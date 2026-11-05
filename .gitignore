@@ -1,0 +1,5 @@
+# dune build output
+_build/
+
+# opam local switch or `opam switch link` symlink (no trailing slash so it matches the symlink too)
+_opam
